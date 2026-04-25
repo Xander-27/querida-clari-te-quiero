@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login 💖</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <!-- Efecto corazones flotantes -->
+    <div id="corazones"></div>
+
+    <!-- Pantalla de Login -->
+    <div id="login" class="pantalla">
+
+        <h2>💖 Ingresa tu nombre 💖</h2>
+        <input type="text" id="usuario" placeholder="Nombre">
+
+        <h3>🔐 Ingresa la contraseña</h3>
+        <input type="password" id="password" placeholder="Fecha Especial">
+
+        <br><br>
+        <button onclick="validarLogin()">Entrar 💌</button>
+
+        <!-- Ícono del sobre con pista -->
+        <div class="sobre" onclick="abrirSobre()">📩</div>
+
+        <!-- Carta con la pista (oculta por defecto) -->
+        <div id="carta-login" class="carta-login oculto">
+            <p>
+                El Usuario es tu nombre más usado <br>
+                y la contraseña es una fecha completa<br>
+                el dia que nos conocimos por primera vez <br>
+                <br>
+                Psdt: al poner la fecha usa el guion ( - - )
+            </p>
+            <button onclick="cerrarSobre()">Cerrar</button>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/global.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+</html>
